@@ -11,7 +11,13 @@ define('DB_USER', 'root');
 define('DB_PASS', '');
 
 // Konfigurasi Aplikasi
-define('BASE_URL', 'http://localhost/pengaduan_eskul/');
+// Auto-detect Base URL agar otomatis bekerja di localhost maupun hosting
+$protocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http";
+$domain = $_SERVER['HTTP_HOST'];
+$dir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME']));
+$dir = $dir === '/' ? '' : $dir;
+define('BASE_URL', $protocol . "://" . $domain . $dir . "/");
+
 define('APP_NAME', 'Sistem Pengaduan Ekstrakulikuler');
 
 // Timezone
