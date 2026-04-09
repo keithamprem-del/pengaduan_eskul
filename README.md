@@ -5,7 +5,7 @@ Sistem pengaduan dan aspirasi siswa kepada organisasi ekstrakulikuler sekolah de
 ## Fitur
 
 ### Siswa
-- Login menggunakan NIS
+- Login menggunakan username dan password 
 - Membuat pengaduan baru
 - Melihat riwayat pengaduan
 - Melihat status dan feedback pengaduan
@@ -91,8 +91,7 @@ pengaduan_eskul/
 - Password: `admin123`
 
 **Siswa:**
-- Masukkan NIS dan Kelas untuk login pertama kali
-- Login selanjutnya hanya perlu NIS
+- Login menggunakan username dan password 
 
 ## Teknologi
 
